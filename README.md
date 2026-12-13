@@ -8,7 +8,7 @@ This project presents an interactive Hospital Emergency Room Dashboard built usi
 - Pivot Tables
 - Pivot Charts
 - Slicers
-- Data Visualization
+- Data Visualization 
 
 ## Dashboard Features
 - Total Number of Patients
