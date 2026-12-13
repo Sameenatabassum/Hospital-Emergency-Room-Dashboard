@@ -22,7 +22,7 @@ This project presents an interactive Hospital Emergency Room Dashboard built usi
 - Monthly and Yearly Filtering
 
 ## Dashboard Preview
-![Hospital Emergency Room Dashboard](Dashboard.png)
+![Hospital Emergency Room Dashboard](Dashboard.jpg)
 
 ## Learning Reference
 This project was developed for learning and practice by following a tutorial from Satish Dhawale.
